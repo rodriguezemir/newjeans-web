@@ -2,7 +2,6 @@
 import Layout from "../layouts/Layout.astro";
 import Header from "../components/Header.astro";
 import Hero from "../components/Hero.astro";
-import Gallery from "../components/Gallery.astro";
 import Modes from "../components/Modes.astro";
 import Tops from "../components/Tops.astro";
 import Store from "../components/Store.astro";
@@ -76,7 +75,12 @@ const structuredData = {
 
   <main>
     <Hero />
-    <Gallery />
+    <Modes />
+    <Tops />
+    <Store />
+    <Blog />
+    <Latency />
+    <Faq />
   </main>
 
   <Footer />
@@ -84,7 +88,6 @@ const structuredData = {
 
 <script>
   import "../scripts/copy-ip";
-  import "../scripts/gallery";
   import "../scripts/online";
   import "../scripts/motion";
 </script>
